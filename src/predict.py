@@ -1,10 +1,15 @@
+import mlflow
+import mlflow.sklearn
 import pandas as pd
-import numpy as np
-import joblib
 
-new_data = pd.DataFrame([[100,250,198]], columns=["TV", "Radio", "Newspaper"])
+mlflow.set_tracking_uri("sqlite:///mlflow.db")
 
-model = joblib.load("models/linear_model.pkl")
+# Load saved model
+model = mlflow.sklearn.load_model(
+    "models:/Sales_Prediction_Model@champion"
+)
+# New observation
+new_data = pd.DataFrame({"TV": [35],"Radio": [50000],"Newspaper": [8]})
+# Prediction
 prediction = model.predict(new_data)
-
-print(f"Predicted Sales is {prediction}")
+print("Prediction:", prediction[0])

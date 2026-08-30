@@ -1,0 +1,23 @@
+artifact_path: file:D:/BOOKS FOR TEACHING/MLOPS_2026_Upgrade/day1_mlops/mlruns/1/models/m-f86542e287f04e6ba581f0380ffb594f/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.15
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.0
+    skops_trusted_types: null
+mlflow_version: 3.15.2
+model_id: m-f86542e287f04e6ba581f0380ffb594f
+model_size_bytes: 7311
+model_uuid: m-f86542e287f04e6ba581f0380ffb594f
+prompts: null
+run_id: f6a41a69d8234c2aac5fde1ac940fb8c
+utc_time_created: '2026-08-30 09:41:45.815795'
